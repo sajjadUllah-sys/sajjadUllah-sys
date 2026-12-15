@@ -2,7 +2,7 @@
 <h3 align="center">A passionate CS grad from United International University, Dhaka, Bangladesh</h3>
 <h3 align="center">Currently doing my MSc in CSE at BRAC University, Dhaka, Bangladesh</h3>
 
-- 🔭 I’m currently working as **AI Developer**
+- 🔭 I’m currently working as **Training and Implementation Associate at Therap BD LTD**
 
 - 🌱 I’m currently learning **Factory Design Patterns**
 
